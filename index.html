@@ -39,7 +39,7 @@
     </div>
 
     <div id="contentView" hidden>
-    <section class="intro section" id="introduction">
+    <section class="intro section" id="about-me">
       <div class="intro-copy">
         <h2>INTRODUCTION</h2>
         <span class="short-line"></span>
@@ -47,14 +47,12 @@
         <p>My name is Clark Kian R. Malite, and I am a Computer Science student who enjoys learning about technology, exploring new ideas, and developing my skills. Through this portfolio, I want to share a little about myself, my abilities, experiences, and the things that represent who I am.</p>
         <p>This portfolio is not just a collection of personal information; it is also a reflection of my growth, creativity, and willingness to learn. I believe that every experience is an opportunity to improve, discover something new, and become a better version of myself.</p>
         <p>Thank you for taking the time to visit my portfolio. I hope this gives you a better understanding of who I am!</p>
-        <div class="about-columns" id="about-me">
-        </div>
       </div>
       <div class="intro-image"><img src="images/gradpic.jpg" alt="Black and white interior photograph"></div>
     </section>
 
     <section class="education section">
-      <h2>Educational Background</h2>
+      <h2>EDUCATIONAL BACKGROUND</h2>
       <div class="team-grid">
         <article class="team-card"><img src="images/malinta.jpg" alt="Brigitte Schwartz"><h3>MALINTA ELEMENTARY SCHOOL</h3><p> 2011 - 2017 - Sitio Malinta, Sampaloc II, Dasmariñas, Cavite, 4114, Philippines </p></article>
         <article class="team-card"><img src="images/newera.jpg" alt="Alfredo Torres"><h3>NEW ERA NATIONAL HIGH SCHOOL</h3><p>2017 - 2021 - 2nd Street, New Era, Sampaloc VI, Dasmarinas City, Cavite, Philippines</p></article>
@@ -148,7 +146,7 @@
       }
     }
 
-    exploreButton.addEventListener('click', () => showContent('introduction'));
+    exploreButton.addEventListener('click', () => showContent('about-me'));
     document.querySelector('.logo').addEventListener('click', event => {
       event.preventDefault();
       showPortfolio();
