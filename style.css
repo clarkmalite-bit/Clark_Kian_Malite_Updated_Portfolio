@@ -227,7 +227,7 @@ a {
 .work h2,
 .hometown h2,
 .contact h2,
-.thanks h2 {
+.contact-placeholder h2 {
     font-size: clamp(44px, 4.2vw, 68px);
     line-height: 1.12;
     letter-spacing: -2px;
@@ -246,8 +246,7 @@ a {
 
 .intro-copy > p,
 .hometown-copy > p,
-.contact-copy > p,
-.thanks-copy > p {
+.contact-copy > p {
     font-size: 14px;
     line-height: 1.45;
     margin: 0 0 18px;
@@ -323,6 +322,11 @@ a {
     object-fit: cover;
     object-position: center;
     filter: grayscale(0%);
+}
+
+.work-card img,
+.work .favorite-card img {
+    border: 3px solid var(--brown);
 }
 
 .work-card h3,
@@ -519,37 +523,29 @@ a {
 
 
 /* ================================
-   10. THANK YOU SECTION
+   10. CONTACT PLACEHOLDER SECTION
 ================================ */
 
-.thanks {
+.contact-placeholder {
     display: grid;
-    grid-template-columns: 50% 50%;
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    padding: clamp(70px, 9vw, 130px) 10%;
 }
 
-.thanks-copy {
-    padding: 8% 12% 8% 21%;
+.contact-placeholder-copy {
+    width: 100%;
+    max-width: 1080px;
 }
 
-.thanks-copy h2 {
-    font-size: clamp(54px, 4.5vw, 74px);
-    margin-bottom: 95px;
+.contact-placeholder-copy h2 {
+    margin: 0 0 52px;
+    text-align: center;
 }
 
-.thanks-copy p {
-    font-size: 15px;
-    line-height: 1.5;
-    margin-bottom: 70px;
-}
-
-.thanks-photo {
-    height: calc(100vh - 92px);
-    min-height: 700px;
-}
-
-.thanks-photo img {
-    filter: grayscale(100%);
+.contact-detail-card {
+    max-width: 720px;
+    margin: 0 auto;
 }
 
 
@@ -644,12 +640,11 @@ a {
 
     .hometown,
     .contact,
-    .thanks {
+    .contact-placeholder {
         min-height: calc(100vh - 68px);
     }
 
-    .hometown-photo,
-    .thanks-photo {
+    .hometown-photo {
         height: calc(100vh - 68px);
         min-height: 600px;
     }
@@ -764,7 +759,7 @@ a {
     .work h2,
     .hometown h2,
     .contact h2,
-    .thanks h2 {
+    .contact-placeholder h2 {
         font-size: 43px;
     }
 
@@ -899,27 +894,16 @@ a {
         gap: 22px;
     }
 
-    .thanks {
-        display: flex;
-        flex-direction: column-reverse;
-        align-items: stretch;
+    .contact-placeholder {
+        padding: 70px 6%;
     }
 
-    .thanks-photo {
-        height: 420px;
-        min-height: 0;
+    .contact-placeholder-copy {
+        padding: 0;
     }
 
-    .thanks-copy {
-        padding: 65px 7%;
-    }
-
-    .thanks-copy h2 {
+    .contact-placeholder-copy h2 {
         margin-bottom: 35px;
-    }
-
-    .thanks-copy p {
-        margin-bottom: 25px;
     }
 
     .footer {
@@ -934,7 +918,7 @@ a {
 .work h2,
 .hometown-copy h2,
 .contact-copy h2,
-.thanks-copy h2 {
+.contact-placeholder-copy h2 {
     font-family: "Playfair Display", Georgia, serif;
     font-size: clamp(44px, 4.2vw, 68px);
     line-height: 1.12;
@@ -953,7 +937,7 @@ a {
     .work h2,
     .hometown-copy h2,
     .contact-copy h2,
-    .thanks-copy h2 {
+    .contact-placeholder-copy h2 {
         font-size: 43px;
     }
 
